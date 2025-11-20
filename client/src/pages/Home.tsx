@@ -346,16 +346,19 @@ export default function Home() {
         <nav className="sticky top-0 z-50 backdrop-blur-2xl bg-background/80 border-b border-primary/10">
           <div className="container mx-auto px-6 py-5 flex items-center justify-between">
             <img 
-              src="/logo-3d-monogram.png" 
+              src="/logo-3d-venom-pro.png" 
               alt="ECOMVENOM" 
-              className="h-16 w-auto"
+              className="h-20 w-auto transition-all duration-500 hover:scale-110 hover:rotate-2 animate-fade-in"
               style={{
                 display: 'block',
                 background: 'transparent',
                 padding: 0,
                 margin: 0,
                 border: 0,
-                boxShadow: '0 10px 30px rgba(0, 0, 0, 0.2)'
+                boxShadow: '0 10px 35px rgba(0, 0, 0, 0.4), 0 0 25px rgba(255, 215, 0, 0.3), 0 0 50px rgba(80, 200, 120, 0.2)',
+                filter: 'brightness(1.1) contrast(1.15) saturate(1.1)',
+                willChange: 'transform',
+                animation: 'pulse-glow 3s ease-in-out infinite'
               }}
             />
             <div className="flex items-center gap-8">
@@ -397,20 +400,51 @@ export default function Home() {
               </span>
             </div>
 
-            {/* Large Venom Wrap Logo */}
-            <img 
-              src="/logo-venom-wrap.png" 
-              alt="ECOMVENOM" 
-              className="w-full max-w-4xl h-auto mb-12 mx-auto animate-fade-up"
-              style={{
-                display: 'block',
-                background: 'transparent',
-                padding: 0,
-                margin: '0 auto 3rem',
-                border: 0,
-                boxShadow: '0 10px 30px rgba(0, 0, 0, 0.2), 0 0 40px rgba(80, 200, 120, 0.15)'
-              }}
-            />
+            {/* Epic 3D Venom Character - Integrated & Animated */}
+            <div className="relative mb-16 animate-fade-up">
+              <div className="relative max-w-6xl mx-auto">
+                {/* Gradient Glow Background */}
+                <div 
+                  className="absolute inset-0 blur-3xl opacity-30"
+                  style={{
+                    background: 'radial-gradient(circle, rgba(212, 175, 55, 0.4) 0%, rgba(80, 200, 120, 0.3) 50%, transparent 70%)'
+                  }}
+                />
+                
+                {/* 3D Venom Character */}
+                <img 
+                  src="/venom-3d-isolated.png" 
+                  alt="Venom" 
+                  className="relative z-10 w-full max-w-3xl h-auto mx-auto"
+                  style={{
+                    display: 'block',
+                    background: 'transparent',
+                    padding: 0,
+                    margin: '0 auto',
+                    border: 0,
+                    filter: 'brightness(1.15) contrast(1.2) saturate(1.1) drop-shadow(0 30px 60px rgba(0, 0, 0, 0.6)) drop-shadow(0 0 80px rgba(80, 200, 120, 0.3))',
+                    willChange: 'transform, filter',
+                    animation: 'venom-breathe 5s ease-in-out infinite, float 8s ease-in-out infinite'
+                  }}
+                />
+                
+                {/* Floating Particles */}
+                <div className="absolute inset-0 pointer-events-none">
+                  {[...Array(8)].map((_, i) => (
+                    <div
+                      key={i}
+                      className="absolute w-2 h-2 bg-primary/30 rounded-full"
+                      style={{
+                        left: `${20 + i * 10}%`,
+                        top: `${30 + (i % 3) * 20}%`,
+                        animation: `float ${4 + i * 0.5}s ease-in-out infinite`,
+                        animationDelay: `${i * 0.3}s`
+                      }}
+                    />
+                  ))}
+                </div>
+              </div>
+            </div>
 
             {/* Main Headline */}
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black mb-8 leading-tight animate-fade-up">
