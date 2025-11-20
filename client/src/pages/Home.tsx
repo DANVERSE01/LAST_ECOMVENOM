@@ -345,9 +345,19 @@ export default function Home() {
         {/* Sticky Navigation */}
         <nav className="sticky top-0 z-50 backdrop-blur-2xl bg-background/80 border-b border-primary/10">
           <div className="container mx-auto px-6 py-5 flex items-center justify-between">
-            <div className="flex items-center gap-3">
-              <img src="/logo-3d-monogram.png" alt="ECOMVENOM" className="h-16 w-auto" />
-            </div>
+            <img 
+              src="/logo-3d-monogram.png" 
+              alt="ECOMVENOM" 
+              className="h-16 w-auto"
+              style={{
+                display: 'block',
+                background: 'transparent',
+                padding: 0,
+                margin: 0,
+                border: 0,
+                boxShadow: '0 10px 30px rgba(0, 0, 0, 0.2)'
+              }}
+            />
             <div className="flex items-center gap-8">
               <span className="text-sm text-muted-foreground hidden md:block font-medium">
                 {t.trustBar}
@@ -388,14 +398,19 @@ export default function Home() {
             </div>
 
             {/* Large Venom Wrap Logo */}
-            <div className="mb-12 animate-fade-up">
-              <img 
-                src="/logo-venom-wrap.png" 
-                alt="ECOMVENOM" 
-                className="w-full max-w-4xl mx-auto h-auto drop-shadow-2xl"
-                style={{ filter: 'drop-shadow(0 0 40px rgba(80, 200, 120, 0.3))' }}
-              />
-            </div>
+            <img 
+              src="/logo-venom-wrap.png" 
+              alt="ECOMVENOM" 
+              className="w-full max-w-4xl h-auto mb-12 mx-auto animate-fade-up"
+              style={{
+                display: 'block',
+                background: 'transparent',
+                padding: 0,
+                margin: '0 auto 3rem',
+                border: 0,
+                boxShadow: '0 10px 30px rgba(0, 0, 0, 0.2), 0 0 40px rgba(80, 200, 120, 0.15)'
+              }}
+            />
 
             {/* Main Headline */}
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black mb-8 leading-tight animate-fade-up">

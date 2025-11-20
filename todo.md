@@ -209,3 +209,16 @@
 - [x] Implement EV monogram in navigation (h-16)
 - [x] Implement venom-wrap logo in hero section (max-w-4xl)
 - [x] Created fusion logo for future use (loading/favicon)
+
+
+## Floating Logo CSS Improvements (Nov 20, 2025)
+
+- [x] Apply floating logo CSS to navigation logo (remove wrapper, add zero padding/border/margin)
+- [x] Apply floating logo CSS to hero logo (remove wrapper, use box-shadow instead of filter)
+- [x] Remove all wrapper divs around logos
+- [x] Add background: transparent explicitly
+- [x] Add padding: 0, margin: 0, border: 0
+- [x] Replace filter: drop-shadow() with box-shadow)
+- [ ] Add mix-blend-mode for natural integration (optional)
+- [x] Test visual integration on different backgrounds
+- [ ] Commit and push changes to GitHub
